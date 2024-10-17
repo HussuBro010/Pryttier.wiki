@@ -44,8 +44,7 @@ $$
 
 ##### 2. ```product(n: int, i: int, expr: Callable) -> float```
 
-This function is similar to the summation but instead of adding, it multiplies the iterations
-It is similar to:
+This function is similar to the summation but instead of adding, it multiplies the iterations, It is similar to:
 
 $$
 \prod^{i}_{n}(expr)
