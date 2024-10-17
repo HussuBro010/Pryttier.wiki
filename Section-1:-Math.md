@@ -118,7 +118,7 @@ factorial(5)
 is the same as:
 
 $$
-5! = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 =
+5! = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 120
 $$
 
 ---
