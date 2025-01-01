@@ -158,7 +158,7 @@ mapRange(5, 0, 10, 0, 100)  # Will output 50
 
 This is a `Vector2` class having `x` and `y` values as inputs.
 
-You can add, subtract, and multiply (dot product) Vectors.
+You can add, subtract, and multiply Vectors.
 
 Example:
 
@@ -182,11 +182,11 @@ Vector3(4, 5, 3)
 
 ##### 10. `cross(a: Vector2 | Vector3, b: Vector2 | Vector3) -> Vector2 | Vector3` (Not Implemented)
 
-This function takes in two vectors (`Vector2` or `Vector3` but not both at the same time) and cross mutiplies them.
+This function takes in two vectors (`Vector2` or `Vector3` but not both at the same time) and cross multiplies them.
 
 ```py
-cross(Vector2(5, 5), Vector2(1, 2))  # will return Vector2(5, 10)
-cross(Vector3(1, 2, 3), Vector3(2, 3, 4))  # will return Vector3(2, 6, 12)
+cross(Vector2(5, 5), Vector2(1, 2))  # will return -2
+cross(Vector3(1, 2, 3), Vector3(2, 3, 4))  # will return Vector3(-1, 2, -1)
 cross(Vector2(5, 5), Vector3(4, 5, 2))  # will give an error because cannot multiply Vector2 with Vector3
 ```
 
@@ -194,8 +194,7 @@ cross(Vector2(5, 5), Vector3(4, 5, 2))  # will give an error because cannot mult
 
 ##### 11. `distance(a: Vector2 | Vector3 | Coord, b: Vector2 | Vector3 | Coord)`
 
-This function returns the distance between two vectors or coords (We will talk more about `Coord` class in the
-"Graphing" Section)
+This function returns the distance between two vectors
 
 Example:
 ```py
